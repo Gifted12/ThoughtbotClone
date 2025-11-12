@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --primary: #201313;
+  --secondary: #faf9f9;
+  --sucribe_btn: #e03131;
+  --navbar_bg: #ffc926;
+  --navhover_btn: #fae29f;
+  --highlighted_text: #ffc726;
+
+  /* #FFE7A3 */
+}
+body {
+  background-color: var(--primary);
+  color: var(--secondary);
+}
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--primary);
+  position: fixed;
+  top: 0;
+}
+header button {
+  background-color: var(--sucribe_btn);
+  border-radius: 20px;
+  border: none;
+  color: var(--secondary);
+  padding: 10px 1.7rem;
+}
+.nav {
+  gap: 3rem;
+  display: flex;
+  align-items: center;
+  font-family: "Poppins",sans-serif;
+}
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+nav a:hover{
+  color: var(--highlighted_text);
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 7rem auto 0 auto;
+  background-color: var(--primary);
+  width: 70%;
+  padding: 10px 10px;
+}
+.blog-hero {
+  display: flex;
+  flex-direction: column;
+  /* width: 65%; */
+  align-items: start;
+}
+.blog-hero h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 42.25px;
+  font-weight: 700;
+  line-height: 53.9px;
+}
+.blog-hero p {
+  font-family: "Vend Sans", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 2.2rem;
+  margin-top: 10px;
+}
+.blog-hero a {
+  color: var(--navhover_btn);
+}
+.blog-post {
+  border-top: 1px solid #5a4040;
+  border-bottom: 1px solid #5a4040;
+  margin: .8rem 0;
+  width: 100%;
+  line-height: 1.8rem;
+  font-family: "Poppins", sans-serif;
+}
+.topics {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0 2rem 0;
+  list-style: none;
+  align-items: center;
+}
+.topics li {
+  border: 1px solid #5a4040b6 ;
+  border-radius: 30px;
+  padding: 9px 12px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+.topics li:hover {
+  background-color: var(--navhover_btn);
+  cursor: pointer;
+  color: initial;
+}
+.topics .first {
+  background-color: var(--navbar_bg);
+  color: initial;
+}
+.topics a {
+  text-decoration: underline;
+  font-size: 1rem;
+}
+.topics a:hover {
+  color: var(--highlighted_text);
+}
+.blog-post h2 {
+  font-size: 1.8rem;
+  font-family: sans-serif;
+  padding-right: 20%;
+}
+.blog-post .meta,.meta1 {
+  font-size: 1.1rem;
+  font-family: sans-serif;
+  padding-right: 20%;
+}
+.tag{
+  font-weight: 700;
+}
+.newsletter{
+  background-color: #5a4040;
+  width: 100%;
+  padding: 1.5rem;
+  border-radius: 5px;
+}
+.newsletter h3{
+  font-size: 1.8rem;
+  padding-right:30%;
+  line-height: 2.2rem;
+
+}
+.newsletter h5{
+  font-size: .8rem;
+  margin: 1rem 0 10px 0;
+  line-height: 2.2rem;
+  font-weight: 400;
+}
+
+.newsletter input{
+  border: none;
+  color: white;
+  border-bottom: 1px solid gray;
+  background-color:inherit;
+  font-size: .9rem;
+  padding: 10px;
+  width: 85%;
+  outline: none;
+}
+.newsletter button{
+  font-size: .8rem;
+  border: none;
+  border-radius: 20px;
+  width: 11%;
+  margin-left: 1rem;
+  padding: 10px;
+  background-color: var(--sucribe_btn);
+  color: var(--secondary);
+}
+.newsFeedmainDiv{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 3.7rem 10px 1.5rem; 
+}
+.post-list{
+  width: 100%;
+}
+article{
+  line-height: 1.6rem;
+  margin: 2.5rem 0;
+}
+article h3{
+  font-size: 1.6rem;
+  margin-bottom: 5px;
+  line-height: 2rem;
+  width: 85%;
+  font-family: "Poppins", sans-serif;
+}
+article p{
+  font-family: "Poppins", sans-serif;
+  font-size: 1.1rem;
+  width: 65%;
+  padding-right:10px ;
+}
+article .tag1{
+  color: var(--navhover_btn);
+  font-weight: 500;
+}
+article .tags{
+  font-family: "Poppins",sans-serif;
+  font-weight: 700;
+  font-size: .7rem;
+  text-transform: uppercase;
+}
