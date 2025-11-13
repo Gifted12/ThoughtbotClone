@@ -1,146 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
     <title>Thought Bot</title>
-</head>
-<body>
-<div class="blog-page">
+  </head>
+  <body>
+    <div class="blog-page">
+      <header class="header">
+        <div class="logo">thoughtbot</div>
+        <nav class="nav">
+          <a href="#">Services</a>
+          <a href="#">Case Studies</a>
+          <a href="#">Blog</a>
+          <a href="#">Resources</a>
+        </nav>
+        <button class="cta">Let's get started!</button>
+      </header>
 
-  <header class="header">
-    <div class="logo">thoughtbot</div>
-    <nav class="nav">
-      <a href="#">Services</a>
-      <a href="#">Case Studies</a>
-      <a href="#">Blog</a>
-      <a href="#">Resources</a>
-    </nav>
-    <button class="cta">Let's get started!</button>
-  </header>
+      <main class="content">
+        <section class="blog-hero">
+          <h1>Giant Robots Smashing Into Other Giant Robots</h1>
+          <p>
+            Written by <a href="#">thoughtbot</a>, your expert partner for
+            design and development.
+          </p>
+        </section>
+        <section class="blog-post featured">
+          <ul class="topics">
+            <li class="first">All Topics</li>
+            <li>Design</li>
+            <li>Development</li>
+            <li>Product</li>
+            <a>More topics</a>
+          </ul>
+          <h2>
+            My Favorite Mac VoiceOver commands
+          </h2>
+          <p class="meta1">
+           The world needs more accessibility tip listicles. Here’s one
+            about screen reader testing.
+          </p>
+          <p class="meta">
+            <span class="tag1">Dave Iverson</span>   -November 10, 2025
+          </p>
+          <span class="tag">Web,  Accessibility,  Voiceover,  Usability</span>
+          <section class="newsletter">
+            <h3>Sign up to receive a weekly recap from thoughtbot</h3>
+            <h5>Your email address</h5>
+            <input type="email" placeholder="Your email address" />
+            <button>Subscribe</button>
+          </section>
+          <div class="newsFeedmainDiv">
+            <p class="stayConncted">
+              Looking for even more ways to stay connected?
+            </p>
+            <div class="newsFeedwrapper">
+              <p>Check out our feeds</p>
+            </div>
+          </div>
+        </section>
+        <section class="post-list">
+          <article class="post">
+            <h3>
+              Extending factory_bot with custom strategies at thoughtbot Open
+              Summit
+            </h3>
+            <p>
+              Learn how to make factory_bot work for your unique product needs.
+              At thoughtbot open summit, Neil carvalho and jose Blanco will lead
+              a live, hands-on session on building custom strategies. Learn how
+              teams can extend and adapt factory_bot for complex applications.
+            </p>
+            <p class="meta">
+              <span class="tag1">Lindsey Christensen</span> – October 28, 2025
+            </p>
+            <span class="tags">Factory Bot, Rails, Events</span>
+          </article>
 
-  <main class="content">
-    <section class="blog-hero">
-      <h1>Giant Robots Smashing Into Other Giant Robots</h1>
-      <p>Written by <a href="#">thoughtbot</a>, your expert partner for design and development.</p>
-    </section>
+          <article class="post">
+            <h3>
+              Rethinking CSS with Roux - debuting at thoughtbot Open Summit
+            </h3>
+            <p>
+              Remember Bourbon and Bitters? Meet their modern successor: Roux...
+            </p>
+            <p class="meta">
+              <span class="tag1">Lindsey Christensen</span> – October 27, 2025
+            </p>
+            <span class="tags">CSS, Open Source, Events, News</span>
+          </article>
 
-    <section class="blog-post featured">
-      <ul class="topics">
-        <li class="first ">All Topics</li>
-        <li>Design</li>
-        <li>Development</li>
-        <li>Product</li>
-        <a>More topics</a>
-      </ul>
-      <h2>The Bike Shed Ep 480: The President’s Doctor with Jared Turner</h2>
-      <p class="meta1">Ají gets his priorities straight as he talks with fellow thoughtboter Jared Turner about his recent article titled The President’s Doctor.</p>
-      <p class="meta"><span class="tag1">Aji Slater</span> – October 28, 2025</p>
-      <span class="tag">Podcast</span>
-      <section class="newsletter">
-        <h3>Sign up to receive a weekly recap from thoughtbot</h3>
-        <h5>Your email address</h5>
-        <input type="email" placeholder="Your email address">
-        <button>Subscribe</button>
-      </section>
-      <div class="newsFeedmainDiv">
-        <p class="stayConncted">Looking for even more ways to stay connected? </p>
-        <div class="newsFeedwrapper">
-          <p>Check out our feeds</p>
+          <article class="post">
+            <h3>
+              Bridging the gap between Rails and React with Superglue at
+              thoughtbot Open Summit
+            </h3>
+            <p>
+              Superglue creator Johnny Ho will showcase how Superglue makes
+              building interactive Rails apps with React seamless...
+            </p>
+            <p class="meta">
+              <span class="tag1">Lindsey Christensen</span> – October 24, 2025
+            </p>
+            <span class="tags">Superglue, Events</span>
+          </article>
+
+          <article class="post">
+            <h3>Announcing the thoughtbot Open Summit 2025 full schedule</h3>
+            <p>
+              From the live Administrate 1.0 release to hands-on sessions with
+              factory_bot, Superglue and Active Agent...
+            </p>
+            <p class="meta">
+              <span class="tag1">Lindsey Christensen</span> – October 23, 2025
+            </p>
+            <span class="tags">Events, News, Open Source</span>
+          </article>
+
+          <article class="post">
+            <h3>Finding Your Niche as a Full Stack Designer</h3>
+            <p>
+              thoughtbot’s full stack designers are multi-faceted consultants...
+            </p>
+            <p class="meta">
+              <span class="tag1">Alex Chen</span> – October 16, 2025
+            </p>
+            <span class="tags">Design, Consulting, Culture</span>
+          </article>
+
+          <article class="post">
+            <h3>Putting our values to work: rethinking expenses</h3>
+            <p>Learn how Ramp helped our remote team simplify expenses...</p>
+            <p class="meta">
+              <span class="tag1">Becky Dunbar</span> – October 15, 2025
+            </p>
+            <span class="tags"
+              >Finance, Expenses, Continuous Improvement, Values</span
+            >
+          </article>
+
+          <article class="post">
+            <h3>
+              The Opinionated thoughtbotter: You’re not a full-stack developer
+              without CSS
+            </h3>
+            <p>
+              Filaina has strong opinions for you about the importance of front
+              end development...
+            </p>
+            <p class="meta">
+              <span class="tag1">Elaina Natario and Svenja Schäffer</span> –
+              October 10, 2025
+            </p>
+            <span class="tag">Podcast</span>
+          </article>
+
+          <article class="post">
+            <h3>
+              Giant Robots Podcast Ep 504: AI is Draining with Pablo Curell
+            </h3>
+            <p>
+              Sami assesses the long term viability of AI with Pablo Curell...
+            </p>
+            <p class="meta">
+              <span class="tag1">ami Birnbaum</span>S – October 9, 2025
+            </p>
+            <span class="tag">Podcast</span>
+          </article>
+
+          <article class="post">
+            <h3>
+              Releasing v 1.0 of Administrate LIVE at thoughtbot Open Summit
+            </h3>
+            <p>
+              What if your admin dashboard worked the way Rails does?
+              Administrate 1.0 is coming...
+            </p>
+            <p class="meta">
+              <span class="tag1">Lindsey Christensen</span> – October 7, 2025
+            </p>
+            <span class="tags">Rails, Open Source</span>
+          </article>
+        </section>
+
+        <div class="pagination">
+          <span>1</span> <span>2</span> <span>3</span> <span>4</span>
+          <span>5</span> ... <a href="#">Next</a> <a href="#">Last</a>
         </div>
-      </div>
-      
-    </section>
-    <section class="post-list">
+      </main>
 
-      <article class="post">
-        <h3>Extending factory_bot with custom strategies at thoughtbot Open Summit</h3>
-        <p>Learn how to make factory_bot work for your unique product needs. At thoughtbot open summit, Neil carvalho and jose
-          Blanco will lead a live, hands-on session on building custom strategies. Learn how teams can extend and adapt factory_bot
-           for complex applications.
-        </p>
-        <p class="meta"><span class="tag1">Lindsey Christensen</span> – October 28, 2025</p>
-        <span class="tags">Factory Bot, Rails, Events</span>
-      </article>
+      <footer class="footer">
+        <div class="footerFirstSection">
+          <h1>thoughtbot</h1>
+          <div>
+            <p>© 2025 thoughtbot, inc.</p>
+            <p>
+              The design of a robot and thoughtbot are registered trademarks of
+              thoughtbot, inc
+            </p>
+          </div>
+        </div>
 
-      <article class="post">
-        <h3>Rethinking CSS with Roux - debuting at thoughtbot Open Summit</h3>
-        <p>Remember Bourbon and Bitters? Meet their modern successor: Roux...</p>
-        <p class="meta"><span class="tag1">Lindsey Christensen</span> – October 27, 2025</p>
-        <span class="tags">CSS, Open Source, Events, News</span>
-      </article>
-
-      <article class="post">
-        <h3>Bridging the gap between Rails and React with Superglue at thoughtbot Open Summit</h3>
-        <p>Superglue creator Johnny Ho will showcase how Superglue makes building interactive Rails apps with React seamless...</p>
-        <p class="meta"><span class="tag1">Lindsey Christensen</span> – October 24, 2025</p>
-        <span class="tags">Superglue, Events</span>
-      </article>
-
-      <article class="post">
-        <h3>Announcing the thoughtbot Open Summit 2025 full schedule</h3>
-        <p>From the live Administrate 1.0 release to hands-on sessions with factory_bot, Superglue and Active Agent...</p>
-        <p class="meta"><span class="tag1">Lindsey Christensen</span> – October 23, 2025</p>
-        <span class="tags">Events, News, Open Source</span>
-      </article>
-
-      <article class="post">
-        <h3>Finding Your Niche as a Full Stack Designer</h3>
-        <p>thoughtbot’s full stack designers are multi-faceted consultants...</p>
-        <p class="meta"><span class="tag1">Alex Chen</span> – October 16, 2025</p>
-        <span class="tags">Design, Consulting, Culture</span>
-      </article>
-
-      <article class="post">
-        <h3>Putting our values to work: rethinking expenses</h3>
-        <p>Learn how Ramp helped our remote team simplify expenses...</p>
-        <p class="meta"><span class="tag1">Becky Dunbar</span> – October 15, 2025</p>
-        <span class="tags">Finance, Expenses, Continuous Improvement, Values</span>
-      </article>
-
-      <article class="post">
-        <h3>The Opinionated thoughtbotter: You’re not a full-stack developer without CSS</h3>
-        <p>Filaina has strong opinions for you about the importance of front end development...</p>
-        <p class="meta"><span class="tag1">Elaina Natario and Svenja Schäffer</span> – October 10, 2025</p>
-        <span class="tag">Podcast</span>
-      </article>
-
-      <article class="post">
-        <h3>Giant Robots Podcast Ep 504: AI is Draining with Pablo Curell</h3>
-        <p>Sami assesses the long term viability of AI with Pablo Curell...</p>
-        <p class="meta"><span class="tag1">ami Birnbaum</span>S – October 9, 2025</p>
-        <span class="tag">Podcast</span>
-      </article>
-
-      <article class="post">
-        <h3>Releasing v 1.0 of Administrate LIVE at thoughtbot Open Summit</h3>
-        <p>What if your admin dashboard worked the way Rails does? Administrate 1.0 is coming...</p>
-        <p class="meta"><span class="tag1">Lindsey Christensen</span> – October 7, 2025</p>
-        <span class="tags">Rails, Open Source</span>
-      </article>
-
-    </section>
-
-    <div class="pagination">
-      <span>1</span> <span>2</span> <span>3</span> <span>4</span> <span>5</span> ...
-      <a href="#">Next</a> <a href="#">Last</a>
+        <div class="footerSecondSection">
+          <div class="footerSecondSection-top">
+            <ul>
+              <li>Services</li>
+              <li>Case Studies</li>
+              <li>Resources</li>
+              <li>Let's Talk</li>
+            </ul>
+            <ul>
+              <li>our company</li>
+              <li>careers</li>
+              <li>purpose</li>
+              <li>blog</li>
+              <li>Events</li>
+              <li>sponsors</li>
+              <li>store</li>
+            </ul>
+            <ul>
+              <li>mastodon</li>
+              <li>blueshy</li>
+              <li>github</li>
+              <li>youtube</li>
+              <li>twitch</li>
+              <li>feeds</li>
+            </ul>
+          </div>
+          <div class="footerSecondSection-bottom">
+            <p>
+              <span>US: +1 (877) 9-ROBOTS</span
+              ><span>UK: +44 (0)20 3807 0560</span>
+            </p>
+            <p>Beware of fraudulent thoughtbot job listings Learn more</p>
+            <ul>
+              <li>Code of conduct</li>
+              <li>Accessibility Statement</li>
+              <li>Privacy Policy</li>
+            </ul>
+          </div>
+        </div>
+      </footer>
     </div>
-  </main>
-
-  <footer class="footer">
-    <div class="logo">thoughtbot</div>
-    <nav class="footer-nav">
-      <a href="#">Services</a>
-      <a href="#">Case Studies</a>
-      <a href="#">Blog</a>
-      <a href="#">Resources</a>
-    </nav>
-    <button class="cta">Let's get started!</button>
-  </footer>
-
-</div>
-
-</body>
+  </body>
 </html>
